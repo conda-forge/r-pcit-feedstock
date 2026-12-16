@@ -3,7 +3,7 @@
 
 package:
   name: r-pcit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2183d6d9ad6159004db272194a695837c7d285bea70a2a49a3781864544223e
 
 build:
-  number: 1009
+  number: 1010
   rpaths:
     - lib/R/lib/
     - lib/
